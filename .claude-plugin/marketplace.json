@@ -1,0 +1,19 @@
+{
+  "name": "hhopkins-plugins",
+  "owner": {
+    "name": "Hunter Hopkins",
+    "email": "hhopkins614@gmail.com"
+  },
+  "metadata": {
+    "description": "Hunter Hopkins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-multimodal",
+      "description": "Multimodal skills for AI-powered applications",
+      "source": "./plugins/ai-multimodal"
+    }
+    
+  ]
+}
